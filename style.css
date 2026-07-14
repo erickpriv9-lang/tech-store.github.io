@@ -174,8 +174,6 @@ nav{
 
 
 
-
-
 /* COLORES Y TAMAÑOS DE LA PARTE DEL INICIO DEL BANNER Y LAS IMAGENES - CARRUSEL */
 
 .hero-section{
@@ -232,11 +230,11 @@ nav{
 }
 
 .hero-banner-2{
-    background-image: url('/imagenes/601c5dcf-be89-4524-ac07-4ed17ee5a08f.png');
+    background-image: url('/imagenes/servicio-tecnico-gaming.png');
 }
 
 .hero-banner-3{
-    background-image: url('/imagenes/ChatGPT Image 12 jul 2026, 20_22_47.png');
+    background-image: url('/imagenes/reddragon-gaming-pc.png');
 }
 
 /* Botones de navegación del carrusel */
@@ -369,8 +367,6 @@ nav{
 
 
 
-
-
 /* COLORES, IMAGENES Y TAMAÑO DE LAS MARCAS*/
 .brands-section{
     background:#f7f8fa;
@@ -423,8 +419,6 @@ nav{
 @media (max-width:860px){
     .brands-grid{ grid-template-columns:repeat(4,1fr); }
 }
-
-
 
 
 
@@ -510,7 +504,6 @@ nav{
     .services-inner{ grid-template-columns:1fr; }
     .services-grid{ grid-template-columns:1fr 1fr; }
 }
-
 
 
 
