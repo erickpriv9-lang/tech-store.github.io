@@ -16,7 +16,6 @@
 
 
 
-
 //PARTE SUPERIOR DEL HEADER
 
 <header>
@@ -55,7 +54,6 @@
 
 
 
-
 //BARRA DE LAS CATEGORIAS
 
 <nav>
@@ -74,17 +72,57 @@
 
 
 
-
-//PARTE DEL BANNER E IMAGENES AL INICIO DEL SITIO
+//PARTE DEL BANNER E IMAGENES AL INICIO DEL SITIO - CARRUSEL
 
 <section class="hero-section">
  <div class="hero-inner">
 
-  <div class="hero-banner">
-    <div class="hero-text">
-      <span class="hero-eyebrow">Lo nuevo</span>
-      <h2>COMPRA TECNOLOGÍA DE CALIDAD</h2>
-      <a href="/todoslosproductos/catalogo.html" class="hero-btn">Ver más</a>
+  <div class="hero-carousel">
+    <div class="carousel-container">
+      <div class="carousel-wrapper">
+        <div class="carousel-slide active">
+          <div class="hero-banner">
+            <div class="hero-text">
+              <span class="hero-eyebrow">Lo nuevo</span>
+              <h2>COMPRA TECNOLOGÍA DE CALIDAD</h2>
+              <a href="/todoslosproductos/catalogo.html" class="hero-btn">Ver más</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-slide">
+          <div class="hero-banner hero-banner-2">
+            <div class="hero-text">
+              <span class="hero-eyebrow">Promoción especial</span>
+              <h2>COMPONENTES EN OFERTA</h2>
+              <a href="/todoslosproductos/catalogo.html" class="hero-btn">Ver más</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel-slide">
+          <div class="hero-banner hero-banner-3">
+            <div class="hero-text">
+              <span class="hero-eyebrow">Servicio técnico</span>
+              <h2>ARMADO Y MANTENIMIENTO</h2>
+              <a href="/todoslosproductos/catalogo.html" class="hero-btn">Ver más</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-prev" onclick="changeSlide(-1)">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <button class="carousel-next" onclick="changeSlide(1)">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+
+      <div class="carousel-dots">
+        <span class="dot active" onclick="currentSlide(0)"></span>
+        <span class="dot" onclick="currentSlide(1)"></span>
+        <span class="dot" onclick="currentSlide(2)"></span>
+      </div>
     </div>
   </div>
 
@@ -126,7 +164,6 @@
     </div>
   </div>
 </section>
-
 
 
 
@@ -240,6 +277,6 @@
 <script src="carrito.js"></script>
 <script src="search-index.js"></script>
 <script src="zoom.js"></script>
+<script src="carousel.js"></script>
 
 </body>
-
