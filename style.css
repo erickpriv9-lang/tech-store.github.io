@@ -174,6 +174,8 @@ nav{
 
 
 
+
+
 /* COLORES Y TAMAÑOS DE LA PARTE DEL INICIO DEL BANNER Y LAS IMAGENES - CARRUSEL */
 
 .hero-section{
@@ -367,6 +369,8 @@ nav{
 
 
 
+
+
 /* COLORES, IMAGENES Y TAMAÑO DE LAS MARCAS*/
 .brands-section{
     background:#f7f8fa;
@@ -419,6 +423,8 @@ nav{
 @media (max-width:860px){
     .brands-grid{ grid-template-columns:repeat(4,1fr); }
 }
+
+
 
 
 
@@ -504,6 +510,7 @@ nav{
     .services-inner{ grid-template-columns:1fr; }
     .services-grid{ grid-template-columns:1fr 1fr; }
 }
+
 
 
 
