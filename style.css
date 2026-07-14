@@ -174,9 +174,7 @@ nav{
 
 
 
-
-
-/* COLORES Y TAMAÑOS DE LA PARTE DEL INICIO DEL BANNER Y LAS IMAGENES*/
+/* COLORES Y TAMAÑOS DE LA PARTE DEL INICIO DEL BANNER Y LAS IMAGENES - CARRUSEL */
 
 .hero-section{
     max-width:1280px;
@@ -190,15 +188,116 @@ nav{
     gap:16px;
 }
 
+/* Estilos del Carrusel */
+.hero-carousel{
+    position: relative;
+    width: 100%;
+}
+
+.carousel-container{
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    border-radius: 6px;
+}
+
+.carousel-wrapper{
+    display: flex;
+    transition: transform 0.5s ease-in-out;
+}
+
+.carousel-slide{
+    min-width: 100%;
+    display: flex;
+    opacity: 0;
+    transition: opacity 0.5s ease-in-out;
+}
+
+.carousel-slide.active{
+    opacity: 1;
+}
+
 .hero-banner{
+    width: 100%;
     background-image: url('/imagenes/ChatGPT Image 12 jul 2026, 20_25_32.png');
     background-size: cover;
     background-position: center;
-    border-radius:6px;
-    min-height:320px;
-    display:flex;
-    align-items:flex-end;
-    padding:30px;
+    border-radius: 0;
+    min-height: 320px;
+    display: flex;
+    align-items: flex-end;
+    padding: 30px;
+}
+
+.hero-banner-2{
+    background-image: url('/imagenes/601c5dcf-be89-4524-ac07-4ed17ee5a08f.png');
+}
+
+.hero-banner-3{
+    background-image: url('/imagenes/ChatGPT Image 12 jul 2026, 20_22_47.png');
+}
+
+/* Botones de navegación del carrusel */
+.carousel-prev,
+.carousel-next{
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(255, 255, 255, 0.7);
+    color: var(--headercarrito);
+    border: none;
+    padding: 12px 16px;
+    font-size: 20px;
+    cursor: pointer;
+    z-index: 10;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.carousel-prev:hover,
+.carousel-next:hover{
+    background: rgba(255, 255, 255, 0.9);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.carousel-prev{
+    left: 10px;
+}
+
+.carousel-next{
+    right: 10px;
+}
+
+/* Puntos indicadores del carrusel */
+.carousel-dots{
+    position: absolute;
+    bottom: 15px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 10;
+}
+
+.dot{
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.5);
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.dot.active{
+    background: rgba(255, 255, 255, 1);
+    transform: scale(1.2);
+}
+
+.dot:hover{
+    background: rgba(255, 255, 255, 0.8);
 }
 
 .hero-eyebrow{
@@ -252,9 +351,18 @@ nav{
 
 @media (max-width:860px){
     .hero-inner{ grid-template-columns:1fr; }
+    
+    .carousel-prev,
+    .carousel-next{
+        padding: 10px 12px;
+        font-size: 16px;
+    }
+    
+    .dot{
+        width: 10px;
+        height: 10px;
+    }
 }
-
-
 
 
 
@@ -311,8 +419,6 @@ nav{
 @media (max-width:860px){
     .brands-grid{ grid-template-columns:repeat(4,1fr); }
 }
-
-
 
 
 
@@ -398,7 +504,6 @@ nav{
     .services-inner{ grid-template-columns:1fr; }
     .services-grid{ grid-template-columns:1fr 1fr; }
 }
-
 
 
 
